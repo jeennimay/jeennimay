@@ -32,7 +32,8 @@ Frontend Developer focused on React, Next.js and TypeScript, design systems and 
   
 <br>
 <div>
-  <a href="https://github.com/jeennimay/jeennimay/blob/main/CV_Jennifer_Mayumi.pdf"><img src="https://img.shields.io/badge/Curriculum-purple?style=for-the-badge"></a>
+  <a href="https://github.com/jeennimay/jeennimay/blob/main/CV_Jennifer_Mayumi_EN.pdf"><img src="https://img.shields.io/badge/Resume-EN-purple?style=for-the-badge"></a>
+  <a href="https://github.com/jeennimay/jeennimay/blob/main/CV_Jennifer_Mayumi.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-PT-purple?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/jeennimay/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://www.instagram.com/jeennimay/"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 <a href="mailto:mayumi.jenni@gmail.com"><img src="https://img.shields.io/badge/email_me-blue?style=for-the-badge&logo=gmail&logoColor=white"></a>
