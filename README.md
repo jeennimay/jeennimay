@@ -1,10 +1,10 @@
-## Oi, eu sou a Jennifer Mayumi 👋
+## Hi, I'm Jennifer Mayumi 👋
 
-Desenvolvedora Frontend com foco em React, Next.js e TypeScript, design systems e microfrontends. Background em UX/UI Design.
+Frontend Developer focused on React, Next.js and TypeScript, design systems and microfrontends. Background in UX/UI Design.
 
-- 👩‍💻 Frontend developer na [Webmotors](https://www.webmotors.com.br/solutions/quemsomos)
-- 👩‍🎓 [Pós Tech Developer 360](https://www.rocketseat.com.br/faculdade/tech-developer-360) — Rocketseat (2025 – 2026)
-- 👩‍🎓 MBA Full Stack Development — Rocketseat (2024 – 2025)
+- 👩‍💻 Frontend Developer at [Webmotors](https://www.webmotors.com.br/solutions/quemsomos)
+- 👩‍🎓 [Tech Developer 360 Postgraduate](https://www.rocketseat.com.br/faculdade/tech-developer-360) — Rocketseat (2025 – 2026)
+- 👩‍🎓 MBA in Full Stack Development — Rocketseat (2024 – 2025)
 - 👩‍🎓 [Certified Tech Developer](https://www.digitalhouse.com/br/produtos/programacao/certified-tech-developer) — Digital House (2021 – 2023)
 
 <br>
